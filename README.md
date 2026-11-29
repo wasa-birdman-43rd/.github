@@ -2,7 +2,7 @@
 
 Organizationのトップに表示する案内は [profile/README.md](profile/README.md) で編集します。資料の置き場所や代が変わったら、案内にある代名とリンクを見直し、更新後に [Organizationのトップ](https://github.com/wasa-birdman-43rd) から目的の資料を開けるか確認してください。
 
-設計値や試験結果は [Docs](https://github.com/wasa-birdman-43rd/Docs)、基板の設計データは [Hard](https://github.com/wasa-birdman-43rd/Hard) に残します。設計を変更したら、Docsの `specifications/` に現在の仕様を、`decisions/` に変更理由を記録します。
+設計値や試験結果は [Docs](https://github.com/wasa-birdman-43rd/Docs)、基板の設計データは [Hard](https://github.com/wasa-birdman-43rd/Hard) に残します。設計を変更したら、Docsの `specifications/` に現在の仕様を、`decisions/` に変更理由を記録します。確認した回路図のコミットと設計資料との差は、Docsの [回路図照合](https://github.com/wasa-birdman-43rd/Docs/blob/main/specifications/schematic_review.md) に記録します。
 
 ## 引き継ぎメモの記入例
 
